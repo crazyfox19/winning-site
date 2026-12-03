@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Ash — Specialty coffee roasted in Yaba, Lagos</title>
+<meta name="description" content="Ember & Ash roasts Nigerian coffee from the Mambilla Plateau and single origins from across Africa, in small batches in Yaba, Lagos.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=erode@400,500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="bar-mark" href="#top">Ember &amp; Ash</a>
+  <nav aria-label="Main">
+    <a href="#coffees">Coffees</a>
+    <a href="#roasting">Roasting</a>
+    <a href="#story">Story</a>
+    <a href="#order">Order</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero: the counter object. The beans in the frame roast themselves. -->
+  <section class="hero" aria-label="Ember & Ash">
+    <p class="hero-line" data-reveal>Specialty coffee, roasted in Yaba, Lagos</p>
+    <figure class="hero-object" data-reveal style="--d:1">
+      <img class="on" src="assets/hero-green.jpg" width="1600" height="1067" alt="Green, unroasted coffee beans" fetchpriority="high">
+      <img src="assets/hero-roasted.jpg" width="1600" height="1067" alt="The same kind of beans after a medium roast, chestnut brown" decoding="async">
+      <img src="assets/hero-dark.jpg" width="1600" height="1067" alt="Dark roasted beans with oil on their surface" decoding="async">
+    </figure>
+    <div class="hero-row" data-reveal style="--d:2">
+      <p>Nigerian coffee from the Mambilla Plateau and six African origins. Roasted Tuesdays and Fridays, delivered across Lagos within two days.</p>
+      <a class="button" href="#coffees">Shop coffees from ₦16,500</a>
+    </div>
+    <h1 class="wordmark" data-reveal style="--d:3">Ember &amp; Ash</h1>
+  </section>
+
+  <!-- Intro: the sentence holds while the journey passes beside it -->
+  <section class="intro" aria-label="Where our coffee comes from">
+    <div class="intro-pin">
+      <div class="intro-words" data-reveal>
+        <p class="statement">Green coffee from the Mambilla Plateau comes down to Lagos in jute sacks. We roast it in Yaba.</p>
+        <p class="intro-note">Every bag carries the date it was roasted and the minute we dropped it from the drum.</p>
+      </div>
+    </div>
+    <div class="intro-pictures">
+      <figure class="ip ip-1" data-reveal>
+        <img src="assets/mambilla-hills.jpg" width="1600" height="1067" alt="Green hills of the Mambilla Plateau under heavy cloud, with cattle grazing" loading="lazy" decoding="async">
+        <figcaption>The Mambilla Plateau, Taraba State, where Nigeria’s arabica grows at up to 1,800 metres.</figcaption>
+      </figure>
+      <figure class="ip ip-2" data-reveal>
+        <img src="assets/ojuelegba.jpg" width="1600" height="1200" alt="Yellow danfo buses and traffic under the Ojuelegba bridge in Yaba" loading="lazy" decoding="async">
+        <figcaption>Ojuelegba, Yaba. The sacks arrive through this traffic.</figcaption>
+      </figure>
+      <figure class="ip ip-3" data-reveal>
+        <img src="assets/pan-roast.jpg" width="1600" height="1067" alt="Pale coffee beans roasting in a pan over open flame" loading="lazy" decoding="async">
+        <figcaption>Coffee roasted over open flame, the Ethiopian way. We use a drum; the fire is the same.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- The collection: sticky photograph, active list -->
+  <section class="coffees" id="coffees" aria-labelledby="coffees-h">
+    <figure class="coffee-picture" aria-live="polite">
+      <div class="coffee-frame">
+        <img class="on" data-for="mambilla" src="assets/mambilla-valley.jpg" width="1600" height="1067" alt="A green valley on the Mambilla Plateau, Nigeria" loading="lazy" decoding="async">
+        <img data-for="kochere" src="assets/ethiopia-ceremony.jpg" width="1600" height="1322" alt="A woman pouring coffee at an Ethiopian coffee ceremony in Addis Ababa" loading="lazy" decoding="async">
+        <img data-for="nyeri" src="assets/cherries.jpg" width="1600" height="1067" alt="Ripe red and yellow coffee cherries among leaves" loading="lazy" decoding="async">
+        <img data-for="huye" src="assets/cherry-section.jpg" width="1600" height="1200" alt="A coffee cherry cut in half, showing the two seeds inside" loading="lazy" decoding="async">
+        <img data-for="boyo" src="assets/bamenda.jpg" width="1600" height="1067" alt="Houses on the green hills of Boyo, near Bamenda, Cameroon" loading="lazy" decoding="async">
+        <img data-for="danfo" src="assets/sacks.jpg" width="1600" height="1339" alt="Stacked jute sacks of green coffee, stencilled with their origins" loading="lazy" decoding="async">
+        <img data-for="harmattan" src="assets/lagoon-dusk.jpg" width="1600" height="1067" alt="Two fishermen in a canoe on the Lagos Lagoon in hazy evening light" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="coffee-caption">Mambilla Plateau, Taraba State, Nigeria.</figcaption>
+    </figure>
+
+    <div class="coffee-list-wrap">
+      <h2 id="coffees-h" class="head" data-reveal>The coffees</h2>
+      <p class="coffee-intro" data-reveal style="--d:1">Seven coffees, sold in 250g bags, whole bean or ground for your brewer. Choose one to read what it tastes like and where we stop its roast.</p>
+      <ul class="coffee-list">
+        <li class="coffee is-active" data-id="mambilla" data-caption="Mambilla Plateau, Taraba State, Nigeria.">
+          <button type="button" aria-expanded="true" aria-controls="c-mambilla"><span>Mambilla Plateau</span><span class="price">₦18,500</span></button>
+          <div class="coffee-detail" id="c-mambilla"><div>
+            <p>Nigeria, Taraba State. Washed arabica, grown at 1,500–1,800 m. Red plum, cocoa nib and cane sugar. We drop it at 10:30, 206°C.</p>
+            <a class="order-link" href="mailto:hello@emberandash.ng?subject=Order%3A%20Mambilla%20Plateau%2C%20250g&amp;body=Hello%20Ember%20%26%20Ash%2C%0A%0AI%E2%80%99d%20like%20to%20order%3A%0AMambilla%20Plateau%2C%20250g%0AWhole%20bean%20or%20ground%20for%3A%20%0ADelivery%20address%20in%20Lagos%3A%20%0A%0AThank%20you.">Order a bag by email</a>
+          </div>          </div>
+        </li>
+        <li class="coffee" data-id="kochere" data-caption="An Ethiopian coffee ceremony, Addis Ababa.">
+          <button type="button" aria-expanded="false" aria-controls="c-kochere"><span>Kochere</span><span class="price">₦21,000</span></button>
+          <div class="coffee-detail" id="c-kochere"><div>
+            <p>Yirgacheffe, Ethiopia. Washed heirloom varieties from 1,900–2,100 m. Jasmine, bergamot and lemon curd. A light roast, dropped at 9:50, 202°C.</p>
+            <a class="order-link" href="mailto:hello@emberandash.ng?subject=Order%3A%20Kochere%2C%20250g&amp;body=Hello%20Ember%20%26%20Ash%2C%0A%0AI%E2%80%99d%20like%20to%20order%3A%0AKochere%2C%20250g%0AWhole%20bean%20or%20ground%20for%3A%20%0ADelivery%20address%20in%20Lagos%3A%20%0A%0AThank%20you.">Order a bag by email</a>
+          </div>          </div>
+        </li>
+        <li class="coffee" data-id="nyeri" data-caption="Ripe coffee cherries, picked by hand.">
+          <button type="button" aria-expanded="false" aria-controls="c-nyeri"><span>Nyeri</span><span class="price">₦22,500</span></button>
+          <div class="coffee-detail" id="c-nyeri"><div>
+            <p>Central Kenya. SL28 and SL34, washed, grown at 1,700 m. Blackcurrant, grapefruit and brown sugar. Dropped at 10:10, 204°C.</p>
+            <a class="order-link" href="mailto:hello@emberandash.ng?subject=Order%3A%20Nyeri%2C%20250g&amp;body=Hello%20Ember%20%26%20Ash%2C%0A%0AI%E2%80%99d%20like%20to%20order%3A%0ANyeri%2C%20250g%0AWhole%20bean%20or%20ground%20for%3A%20%0ADelivery%20address%20in%20Lagos%3A%20%0A%0AThank%20you.">Order a bag by email</a>
+          </div>          </div>
+        </li>
+        <li class="coffee" data-id="huye" data-caption="Inside a coffee cherry: the two seeds we roast.">
+          <button type="button" aria-expanded="false" aria-controls="c-huye"><span>Huye</span><span class="price">₦19,500</span></button>
+          <div class="coffee-detail" id="c-huye"><div>
+            <p>Southern Rwanda. Red bourbon, washed, from 1,800 m. Red apple, black tea and honey. Dropped at 10:40, 207°C.</p>
+            <a class="order-link" href="mailto:hello@emberandash.ng?subject=Order%3A%20Huye%2C%20250g&amp;body=Hello%20Ember%20%26%20Ash%2C%0A%0AI%E2%80%99d%20like%20to%20order%3A%0AHuye%2C%20250g%0AWhole%20bean%20or%20ground%20for%3A%20%0ADelivery%20address%20in%20Lagos%3A%20%0A%0AThank%20you.">Order a bag by email</a>
+          </div>          </div>
+        </li>
+        <li class="coffee" data-id="boyo" data-caption="The hills of Boyo, near Bamenda, Cameroon.">
+          <button type="button" aria-expanded="false" aria-controls="c-boyo"><span>Boyo</span><span class="price">₦17,500</span></button>
+          <div class="coffee-detail" id="c-boyo"><div>
+            <p>Bamenda Highlands, Cameroon. Natural process, dried in the cherry, from 1,400 m. Dark chocolate, dried fig and tamarind. Dropped at 11:20, 211°C.</p>
+            <a class="order-link" href="mailto:hello@emberandash.ng?subject=Order%3A%20Boyo%2C%20250g&amp;body=Hello%20Ember%20%26%20Ash%2C%0A%0AI%E2%80%99d%20like%20to%20order%3A%0ABoyo%2C%20250g%0AWhole%20bean%20or%20ground%20for%3A%20%0ADelivery%20address%20in%20Lagos%3A%20%0A%0AThank%20you.">Order a bag by email</a>
+          </div>          </div>
+        </li>
+        <li class="coffee" data-id="danfo" data-caption="Green coffee in jute sacks, stencilled with where it grew.">
+          <button type="button" aria-expanded="false" aria-controls="c-danfo"><span>Danfo espresso</span><span class="price">₦16,500</span></button>
+          <div class="coffee-detail" id="c-danfo"><div>
+            <p>Our house espresso: Mambilla and Boyo, roasted apart and blended after. Molasses, roasted groundnut and orange peel. Dropped at 12:25, 216°C.</p>
+            <a class="order-link" href="mailto:hello@emberandash.ng?subject=Order%3A%20Danfo%20espresso%2C%20250g&amp;body=Hello%20Ember%20%26%20Ash%2C%0A%0AI%E2%80%99d%20like%20to%20order%3A%0ADanfo%20espresso%2C%20250g%0AWhole%20bean%20or%20ground%20for%3A%20%0ADelivery%20address%20in%20Lagos%3A%20%0A%0AThank%20you.">Order a bag by email</a>
+          </div>          </div>
+        </li>
+        <li class="coffee" data-id="harmattan" data-caption="The Lagos Lagoon in harmattan haze.">
+          <button type="button" aria-expanded="false" aria-controls="c-harmattan"><span>Harmattan</span><span class="price">₦24,000</span></button>
+          <div class="coffee-detail" id="c-harmattan"><div>
+            <p>Our seasonal coffee, roasted only while the harmattan blows, December to February. A natural Guji from Ethiopia: strawberry, hibiscus and dark sugar. Dropped at 10:00, 203°C.</p>
+            <a class="order-link" href="mailto:hello@emberandash.ng?subject=Order%3A%20Harmattan%2C%20250g&amp;body=Hello%20Ember%20%26%20Ash%2C%0A%0AI%E2%80%99d%20like%20to%20order%3A%0AHarmattan%2C%20250g%0AWhole%20bean%20or%20ground%20for%3A%20%0ADelivery%20address%20in%20Lagos%3A%20%0A%0AThank%20you.">Order a bag by email</a>
+          </div>          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- The roast: photographs down a diagonal -->
+  <section class="process" id="roasting" aria-labelledby="process-h">
+    <h2 id="process-h" class="head process-h" data-reveal>From green to first crack</h2>
+
+    <figure class="st st-f1" data-reveal>
+      <img src="assets/drum-roaster.jpg" width="1227" height="1600" alt="A cast-iron drum roaster with its round cooling tray in front" loading="lazy" decoding="async">
+      <figcaption>A drum roaster: the beans tumble inside, over the flame.</figcaption>
+    </figure>
+    <p class="st st-t1" data-reveal style="--d:1"><strong>In the first five minutes</strong> the green coffee goes into a drum already at 200°C. The beans pull the heat down, then climb with it, drying from grey-green to straw. The room smells of cut grass, then of hay.</p>
+
+    <figure class="st st-f2" data-reveal>
+      <img src="assets/roast-progression.jpg" width="1600" height="1200" alt="Bags of coffee samples in a row, from pale green to almost black" loading="lazy" decoding="async">
+      <figcaption>One roast, sampled every minute.</figcaption>
+    </figure>
+    <p class="st st-t2" data-reveal style="--d:1"><strong>By minute nine</strong> the sugars have browned and the smell is bread and caramel. At about 196°C the beans split open with a sound like popcorn. That first crack is where we start counting, in seconds.</p>
+
+    <figure class="st st-f3" data-reveal>
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/cooling-tray-poster.jpg" width="854" height="480" aria-label="Freshly roasted beans turning in a cooling tray">
+        <source src="assets/cooling-tray.webm" type="video/webm">
+        <source src="assets/cooling-tray.mp4" type="video/mp4">
+      </video>
+      <figcaption>The drop: beans stirred in the cooling tray.</figcaption>
+    </figure>
+    <p class="st st-t3" data-reveal style="--d:1"><strong>At the drop</strong>, one to three minutes after first crack depending on the coffee, the beans tip into the cooling tray. Arms stir them until they are cool to the hand, in under four minutes. Then they rest a day before they are bagged.</p>
+  </section>
+
+  <!-- The live thing: stop the roast yourself -->
+  <section class="dial" id="dial" aria-labelledby="dial-h">
+    <div class="dial-bean" aria-hidden="true">
+      <svg viewBox="0 0 400 480" class="bean">
+        <g class="bean-body">
+          <ellipse class="bean-fill" cx="200" cy="240" rx="150" ry="200" fill="#6e3f1e"/>
+          <ellipse class="bean-light" cx="150" cy="170" rx="70" ry="110" fill="#ffffff" opacity="0.07"/>
+          <path class="bean-crease" d="M205 50 C 150 150, 255 250, 200 330 C 170 375, 190 410, 200 432" fill="none" stroke="#1c110a" stroke-width="16" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+    <div class="dial-read">
+      <h2 id="dial-h" class="head" data-reveal>Stop the roast yourself</h2>
+      <p class="dial-intro" data-reveal style="--d:1">Drag the drum clock. Watch the bean change and read what it would taste like if we dropped it there.</p>
+      <p class="dial-figures"><output class="dial-time" id="dial-time">10:30</output> <output class="dial-temp" id="dial-temp">206°C</output></p>
+      <p class="dial-stage" id="dial-stage">Medium. Sweet and round; the fruit holds and chocolate begins.</p>
+      <p class="dial-match" id="dial-match">Our Mambilla Plateau drops here, at 10:30.</p>
+      <label class="dial-control" for="roast">
+        <span class="sr">Roast time, in seconds</span>
+        <span class="dial-track" aria-hidden="true"><span class="dial-fill"></span></span>
+        <input id="roast" type="range" min="0" max="960" step="5" value="630" aria-valuetext="10 minutes 30 seconds, 206 degrees">
+      </label>
+      <div class="dial-ends"><span>Green</span><span>First crack</span><span>Ash</span></div>
+    </div>
+  </section>
+
+  <!-- Story: square picture as drop capital -->
+  <section class="story" id="story" aria-label="Our story">
+    <ul class="facts" data-reveal>
+      <li>Yaba, Lagos</li>
+      <li>Roasting since 2021</li>
+      <li>Open cuppings, Saturdays at 10am</li>
+    </ul>
+    <div class="story-text">
+      <p class="story-lead" data-reveal><img class="story-cap" src="assets/yaba.jpg" width="1600" height="1067" alt="Yaba from above: a long road, low roofs and Lagos haze" loading="lazy" decoding="async">Ember is the heat we roast with. Ash is what coffee becomes when nobody watches the drum. We stop everything in between.</p>
+      <p class="story-more" data-reveal style="--d:1">Ember &amp; Ash is a small roastery in Yaba. We started with a two-kilo roaster and a list of Lagos cafés that wanted Nigerian coffee, roasted fresh, and could not find it. Now we roast twice a week, a few kilos at a time, by someone listening for the crack, and deliver across Lagos within two days of the drop.</p>
+    </div>
+  </section>
+
+  <!-- Contact: the address as display type -->
+  <section class="contact" id="order" aria-label="Order and contact">
+    <p class="contact-ask" data-reveal>Write to order beans, book a Saturday cupping or open a café account.</p>
+    <a class="contact-mail" href="mailto:hello@emberandash.ng?subject=Hello%20Ember%20%26%20Ash" data-reveal style="--d:1">hello@<br class="br-phone">emberandash.ng</a>
+    <div class="contact-corners">
+      <p>Roastery in Yaba, Lagos<br>Tuesday to Saturday, 8am–6pm</p>
+      <p><a href="#instagram">Instagram</a><a href="#whatsapp">WhatsApp</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="credits">Photographs show coffee’s world, not our roastery. Pictures and footage: <a href="https://commons.wikimedia.org/w/index.php?curid=128190371">“Green Coffee Beans”</a> by Michael Allen Smith, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=20606129">“Roasted Coffee Beans Texture”</a> by freestock.ca, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=173281">“Espresso-roasted coffee beans”</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=60204775">“The Mambilla Plateau, Nigeria 01”</a> and <a href="https://commons.wikimedia.org/w/index.php?curid=60205608">“09”</a> by Ebere Jude Ekemezie, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=80181017">“East view of Ojuelegba bridge, Yaba”</a> by Omoeko Media, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=70775258">“Bunna4 – Roasting coffee beans”</a> by Jean Rebiffé, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=6089900">“Ethiopian coffee ceremony – Addis Ababa”</a> by Irene2005, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=113657021">“Freshly harvested coffee cherries”</a> by PilotChicago, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=39235447">“Coffee cherry cross section”</a> by Michael.C.Wright, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=69558692">“Boyo hills of Bamenda, Cameroon 03”</a> by Alangi Derick, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Coffee_sacks.jpg">“Coffee sacks”</a> by Downtowngal, public domain; <a href="https://commons.wikimedia.org/w/index.php?curid=69886253">“Lagos Lagoon – Brothers at Dusk”</a> by Obii Okongwu, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=15889316">“Coffee Roasting Machine”</a> by RudolfSimon, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Roasting_Coffee_Progression.png">“Roasting Coffee Progression”</a> by Nachotacl, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Kaffe_-_Ystad-2024.ogg">“Kaffe – Ystad 2024”</a> by Jonn Leffmann, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:2013_Yaba_Lagos_Nigeria_12998105744.jpg">“2013 Yaba Lagos Nigeria”</a> by T. Obi, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>. All via Wikimedia Commons.</p>
+  <div class="foot-line">
+    <span>Specialty coffee roasters, Lagos</span>
+    <span class="foot-links"><a href="#coffees">Coffees</a><a href="#roasting">Roasting</a><a href="#story">Story</a><a href="#order">Order</a></span>
+    <span class="foot-end">© 2026 Ember &amp; Ash · <a href="#privacy">Privacy</a></span>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
